@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Key Concepts</title>
+    <link rel="icon" type="image/x-icon" href="images/landscape.png">
+    <!-- For linked Style Sheet, All CSS is there!-->
+    <link rel="stylesheet" href="superCoolCSS.css">
+    <!-- For linked JavaScript, All JS is there!-->
+    <script src="coolScripts.js"></script>
+  </head>
+
+
+
+  <body>
+
+
+    <main>
+
+
+      <div class = pageContainer>
+      <div class = nonFooterContent> <!-- Unused atm -->
+
+
+        <div class = titleBar>
+          <p>Ian's Blog | Key Concepts</p>
+        </div>
+
+          <!--The Main Navigation Bar-->
+
+       <!-- THIS IS FOR SMALL SCREENS ONLY-->
+        <div class = smallScreenNavBarFlexBox>
+
+
+            <!-- Hamburger Nav Menu -->
+            <!-- "Hamburger Menu" 3 bar icon for toggling HS void so it doesn't go anywhere, and no reload i.e. filler-->
+            <a href="javascript:void(0);" onclick="hamburgerSpread()">
+              <img class = donthideme src="images/three-horizontal-lines-icon.svg" alt="Hamburger Menu CLICK ME">
+            </a>
+
+
+          <div class = topHam>
+            <!-- Nav links (HIDDEN BY DEFAULT) -->
+            <div id="pageLinks">
+              <a class = zippy href ="index.html" target ="_self">🏠 HOME</a>
+              <a class = zippy href ="fibers.html" target ="_self">🧵 NATURAL FIBERS</a>
+              <a class = zippy href ="leather.html" target ="_self">💼 LEATHER</a>
+              <a class = zippy href ="quiz.html" target ="_self">📝 QUIZ</a>
+              <a class = zippy href ="aboutme.html" target ="_self">🧔🏽 ABOUT ME</a>
+              <a class = zippy href ="resources.html" target ="_self">🔎 RESOURCES</a>
+            </div>
+
+
+
+          </div>
+
+        </div>
+
+         <!-- END OF SMALL SCREENS ONLY-->
+
+
+
+
+
+
+
+
+
+        <!-- THIS IS FOR LARGE SCREENS ONLY-->
+
+        <div class = navBarFlexBox>
+
+          <a class = homeButton href = "index.html" target="_self">
+            <img class=homeButton src="images/home.svg" alt="Home_Icon">
+          </a>
+              <a class = navBarButton href ="fibers.html" target ="_self">🧵 NATURAL FIBERS</a>
+              <a class = navBarButton href ="leather.html" target ="_self">💼 LEATHER</a>
+              <a class = navBarButton href ="quiz.html" target ="_self">📝 QUIZ</a>
+              <a class = navBarButton href ="aboutme.html" target ="_self">🧔🏽 ABOUT ME</a>
+              <a class = navBarButton href ="resources.html" target ="_self">🔎 RESOURCES</a>
+        </div>
+        <!-- END OF LARGE SCREENS ONLY-->
+
+
+
+       <!-- Image Flexbox for Pictures???-->
+        <div id = flexboxGOOD>
+         <img class= imagesInFlex src="images/cloths/staple.png" alt="Different Staple Lengths of Cotton">
+          <img class= imagesInFlex src="images/cloths/bondedLeather.png" alt="Bonded / Genuine Leather">
+        </div>
+
+
+        <div id = flexboxGOOD>
+        <div class = cohesionWrapper id = columnFlexboxGOOD>
+            <p class = tabbedParagraphNOBG>There are a few vocab words you should get comfy with before you explore the rest of this site, to help you understand whats going on.
+          
+          </p>
+
+          <dl class = textBox>
+          <dt><i>Staple</i></dl> 
+            <dd class = textBox>Is a term used to refer to discrete lengths of fibers. Lets say you have two grades of cotton one high and one lower, the higher one will  have a longer staple length, resulting in better strength, and the ability to make finer yarn for finer garments.
+            </dd>
+          <dt class = textBox><i>Bast Fiber</i></dl>  
+            <dd class = textBox>Is a term used to refer to the long strong fibers found in the bast or outer structure of the stalk of the plant. A few examples are flax and hemp.
+           </dd>
+          <dt class = textBox><i>Seed Fiber</i></dl>
+            <dt class = textBox>Is a term that in the context of the clothing industry is specifically used to accurately describe the boll or protective fiberous seed covering of the cotton plant.
+            </dt>
+          <dt class = textBox><i>Animal Fiber</i></dl> 
+            <dd class = textBox>Is a term that is used to describe fibers that unlike plant fibers which are primarily composed of cellulose, are instead mostly made up of animal proteins. This includes outlies such as the silks of silkworms and spiders.
+              </dd>
+          <dt class = textBox><i>"Genuine Leather"</i></dl>  
+            <dd class = textBox>Is a term usually used to describe the lowest of grade of leather products. Like you can claim that MDF (medium density fiberboard, IKEA furniture material) is wood, likewise you can label shredded up and glued lower grade leather as genuine. There are other more enlightening terms on the leather page for better grades of leather. Also known as reconstituted leather, and bonded leather
+              </dd>
+          </dl>
+        </div>
+        </div>
+
+
+               <!-- Image Flexbox For Uniform Photos -->
+        <div id = flexboxGOOD>
+          <img class= imagesInFlexMAX350px src="images/cloths/woolStaple.jpg" alt="Staple Length of Different Wools">
+        </div>
+
+
+
+        <!-- END OF PAGE CONTAINER-->
+        </div>
+      </div>
+    </main>
+
+    <footer class = footer>
+      <div>
+        <p class = disclaimer> This is a class project, Class Website --></p>
+        <a class = classLink href="https://ksuweb.github.io/IT3203/" target="_blank">CLICK ME!</a>
+        <p>Made from scratch by Ian Rose, December 2025</p>
+      </div>
+    </footer>
+
+  </body>
+</html>

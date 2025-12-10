@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Home</title>
+    <link rel="icon" type="image/x-icon" href="images/landscape.png">
+    <!-- For linked Style Sheet, All CSS is there!-->
+    <link rel="stylesheet" href="superCoolCSS.css">
+    <!-- For linked JavaScript, All JS is there!-->
+    <script src="coolScripts.js"></script> 
+ </head>
+
+
+
+  <body>
+
+
+    <main>
+
+
+      <div id = flexboxGOOD>
+        <div class = nonFooterContent> <!-- Unused atm -->
+
+
+        <div class = titleBar>
+          <p>Ian's Blog | Home</p>
+        </div>
+
+          <!--The Main Navigation Bar-->
+
+       <!-- THIS IS FOR SMALL SCREENS ONLY-->
+        <div class = smallScreenNavBarFlexBox>
+
+
+            <!-- Hamburger Nav Menu -->
+            <!-- "Hamburger Menu" 3 bar icon for toggling HS void so it doesn't go anywhere, and no reload i.e. filler-->
+            <a href="javascript:void(0);" onclick="hamburgerSpread()">
+              <img class = donthideme src="images/three-horizontal-lines-icon.svg" alt="Hamburger Menu CLICK ME">
+            </a>
+
+
+          <div class = topHam>
+            <!-- Nav links (HIDDEN BY DEFAULT) -->
+            <div id="pageLinks">
+              <a class = zippy href ="index.html" target ="_self">🏠 HOME</a>
+              <a class = zippy href ="concepts.html" target ="_self">💡 KEY CONCEPTS</a>
+              <a class = zippy href ="fibers.html" target ="_self">🧵 NATURAL FIBERS</a>
+              <a class = zippy href ="leather.html" target ="_self">💼 LEATHER</a>
+              <a class = zippy href ="quiz.html" target ="_self">📝 QUIZ</a>
+              <a class = zippy href ="aboutme.html" target ="_self">🧔🏽 ABOUT ME</a>
+              <a class = zippy href ="resources.html" target ="_self">🔎 RESOURCES</a>
+            </div>
+
+
+
+          </div>
+
+        </div>
+
+         <!-- END OF SMALL SCREENS ONLY-->
+
+
+
+
+
+
+
+
+
+        <!-- THIS IS FOR LARGE SCREENS ONLY-->
+
+        <div class = navBarFlexBox>
+
+          <a class = homeButton href = "index.html" target="_self">
+            <img class=homeButton src="images/home.svg" alt="Home_Icon">
+          </a>
+              <a class = navBarButton href ="concepts.html" target ="_self">💡 KEY CONCEPTS</a>
+              <a class = navBarButton href ="fibers.html" target ="_self">🧵 NATURAL FIBERS</a>
+              <a class = navBarButton href ="leather.html" target ="_self">💼 LEATHER</a>
+              <a class = navBarButton href ="quiz.html" target ="_self">📝 QUIZ</a>
+              <a class = navBarButton href ="aboutme.html" target ="_self">🧔🏽 ABOUT ME</a>
+              <a class = navBarButton href ="resources.html" target ="_self">🔎 RESOURCES</a>
+        </div>
+        <!-- END OF LARGE SCREENS ONLY-->
+
+
+
+       <!-- Image Flexbox for Allen Edmonds Shoes Banner-->
+        <div id = flexboxGOOD>
+          <img class= imagesInFlex src="images/cloths/reserve.png" alt="Allen Edmonds Reserve Shoe Lineup">
+        </div>
+
+
+        <div id = flexboxGOOD>
+        <div class = cohesionWrapper id = columnFlexboxGOOD>
+            <p class = tabbedParagraphNOBG>
+          Welcome to my blog! Here I talk about natural fibers, animal leather and their use in clothing and accessories. Some key terms that will help you understand other content on this site are located in the "Key Concepts" page.
+           </p>
+          <p class = tabbedParagraphNOBG>
+          I'm not an expert but there a few nuggets of knowledge I feel are worth sharing in the hopes of making them more well known. Escpecially in this modern age of globe spanning industry, and better connectivity, it's more important and more difficult than ever to be an educated consumer.
+          </p>
+          <p class = tabbedParagraphNOBG>
+          On this site, I will only speak about wholly natural fibers and leathers, as they are widely considered to have superior physical properties, such as durability, breathability, drape, and sustainability as opposed to their sythetic counterparts, except in a few special niches.
+          </p>
+    
+        </div>
+        </div>
+
+
+               <!-- Image Flexbox For Fiber Photos -->
+        <div id = flexboxGOOD>
+          <img class= imagesInFlexMAX350px src="images/cloths/swatches.jpg" alt="Swatches of Natural Cloth">
+          <img class= imagesInFlexMAX350px src="images/cloths/woolBasket.jpg" alt="Basket of Recycled Wool">
+        </div>
+
+
+        <div id = flexboxGOOD>
+          <div>
+            <p class = textBox>
+             Reasons I should have taken up interest in clothing made from natural fiber sooner...
+            </p>
+          </div>
+          <div class = textBox2>
+            <ol>
+              <li>My military service exposed me to the machinations of uniforms more than most see.</li>
+              <br>
+              <li>The importance and close relationship between 19th and 20th century industrial garment manufacturing machines and modern general computers.</li>
+              <br>
+              <li>To Stay warmer in winter, and cooler in summer, as well as better breathability and sweat management.</li>
+              <br>
+              <li>To help make better first impressions, and enjoy longer lasting harder wearing clothes I can replace less often, and appreciate longer</li>
+            </ol> 
+          </div>
+        </div>
+
+
+        <!-- END OF PAGE CONTAINER-->
+        </div>
+      </div>
+    </main>
+
+    <footer class = footer>
+      <div>
+        <p class = disclaimer> This is a class project, Class Website --></p>
+        <a class = classLink href="https://ksuweb.github.io/IT3203/" target="_blank">CLICK ME!</a>
+        <p>Made from scratch by Ian Rose, December 2025</p>
+      </div>
+    </footer>
+
+  </body>
+</html>
